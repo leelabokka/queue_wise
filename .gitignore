@@ -1,0 +1,19 @@
+env/
+.venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+node_modules/
+dist/
+.env
+
+# Environment files
+.env.*
+!.env.example
+
+# Python virtual environments
+backend/env/
+backend/venv/
+
+# Local settings backups
+backend/config/settings_backup.py

@@ -1,0 +1,8 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
+<rect width="400" height="220" rx="18" fill="#e4f4f1"/>
+<circle cx="200" cy="95" r="65" fill="#bce4dc"/>
+<rect x="145" y="48" width="110" height="95" rx="12" fill="#fff" stroke="#168575" stroke-width="6"/>
+<circle cx="185" cy="82" r="17" fill="#168575"/>
+<path d="M160 120q25-35 50 0M215 80h22M215 100h22" stroke="#168575" stroke-width="6" fill="none" stroke-linecap="round"/>
+<text x="200" y="190" font-size="22" text-anchor="middle" fill="#12685e">HEALTH CARD</text>
+</svg>

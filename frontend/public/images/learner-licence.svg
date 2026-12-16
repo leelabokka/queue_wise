@@ -1,0 +1,8 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
+<rect width="400" height="220" rx="18" fill="#f0e9ff"/>
+<circle cx="200" cy="95" r="65" fill="#d8c9f5"/>
+<rect x="145" y="48" width="110" height="95" rx="12" fill="#fff" stroke="#7952b5" stroke-width="6"/>
+<circle cx="200" cy="85" r="20" fill="none" stroke="#7952b5" stroke-width="6"/>
+<path d="M165 125q35-45 70 0" stroke="#7952b5" stroke-width="6" fill="none" stroke-linecap="round"/>
+<text x="200" y="190" font-size="22" text-anchor="middle" fill="#63419a">LEARNER LICENCE</text>
+</svg>

@@ -1,0 +1,25 @@
+services:
+  backend:
+    build: ./backend
+    container_name: queuewise-backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend:/app
+    environment:
+      DB_NAME: /app/db.sqlite3
+      CORS_ALLOWED_ORIGINS: http://localhost:3000
+    restart: unless-stopped
+  frontend:
+    build: ./frontend
+    container_name: queuewise-frontend
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    environment:
+      VITE_API_BASE_URL: http://localhost:8000
+    depends_on:
+      - backend
+    restart: unless-stopped

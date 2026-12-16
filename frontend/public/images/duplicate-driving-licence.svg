@@ -1,0 +1,8 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
+<rect width="400" height="220" rx="18" fill="#e3efff"/>
+<circle cx="200" cy="95" r="65" fill="#c3d9f8"/>
+<rect x="145" y="55" width="85" height="75" rx="10" fill="#fff" stroke="#326bb0" stroke-width="6"/>
+<path d="M165 78h45M165 98h35" stroke="#326bb0" stroke-width="6" stroke-linecap="round"/>
+<path d="M245 75l25 25-40 40-25 5 5-25z" fill="#326bb0"/>
+<text x="200" y="190" font-size="22" text-anchor="middle" fill="#244f87">DUPLICATE LICENCE</text>
+</svg>
